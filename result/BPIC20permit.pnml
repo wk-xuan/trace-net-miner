@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="imdf_net_1789396757.9485414" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>imdf_net_1789396757.9485414</text>
+    </name>
+    <page id="n0">
+      <place id="p_19">
+        <name>
+          <text>p_19</text>
+        </name>
+      </place>
+      <place id="p_20">
+        <name>
+          <text>p_20</text>
+        </name>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="p_7">
+        <name>
+          <text>p_7</text>
+        </name>
+      </place>
+      <place id="p_13">
+        <name>
+          <text>p_13</text>
+        </name>
+      </place>
+      <place id="p_16">
+        <name>
+          <text>p_16</text>
+        </name>
+      </place>
+      <place id="p_17">
+        <name>
+          <text>p_17</text>
+        </name>
+      </place>
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p_6">
+        <name>
+          <text>p_6</text>
+        </name>
+      </place>
+      <place id="p_4">
+        <name>
+          <text>p_4</text>
+        </name>
+      </place>
+      <place id="p_14">
+        <name>
+          <text>p_14</text>
+        </name>
+      </place>
+      <place id="p_9">
+        <name>
+          <text>p_9</text>
+        </name>
+      </place>
+      <place id="p_8">
+        <name>
+          <text>p_8</text>
+        </name>
+      </place>
+      <place id="p_10">
+        <name>
+          <text>p_10</text>
+        </name>
+      </place>
+      <place id="p_3">
+        <name>
+          <text>p_3</text>
+        </name>
+      </place>
+      <place id="p_5">
+        <name>
+          <text>p_5</text>
+        </name>
+      </place>
+      <place id="p_12">
+        <name>
+          <text>p_12</text>
+        </name>
+      </place>
+      <place id="p_18">
+        <name>
+          <text>p_18</text>
+        </name>
+      </place>
+      <transition id="c6d31d8e-1c5c-45fe-8b34-2c85de9774f7">
+        <name>
+          <text>Permit SUBMITTED by EMPLOYEE</text>
+        </name>
+      </transition>
+      <transition id="skip_2">
+        <name>
+          <text>skip_2</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b16048c5-c594-40d7-a578-61164dcf981c"/>
+      </transition>
+      <transition id="ed2ede17-ae30-4a89-aefc-b87c9bdae359">
+        <name>
+          <text>Declaration SUBMITTED by EMPLOYEE</text>
+        </name>
+      </transition>
+      <transition id="112ae79c-6a94-47b9-8ccb-92e107b48862">
+        <name>
+          <text>Declaration REJECTED by EMPLOYEE</text>
+        </name>
+      </transition>
+      <transition id="d9d9906e-0d94-40fe-aa4a-bc3fb9d3cebc">
+        <name>
+          <text>End trip</text>
+        </name>
+      </transition>
+      <transition id="skip_6">
+        <name>
+          <text>skip_6</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="d6e1b054-7d68-411e-bed1-02c91d7f2ebe"/>
+      </transition>
+      <transition id="skip_8">
+        <name>
+          <text>skip_8</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1ee44c42-d9f6-4b42-a867-f0e62c5f57c1"/>
+      </transition>
+      <transition id="0730fc06-88c7-4840-b71a-39379cf45c5d">
+        <name>
+          <text>Declaration APPROVED by BUDGET OWNER</text>
+        </name>
+      </transition>
+      <transition id="skip_1">
+        <name>
+          <text>skip_1</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="f7cba446-59a9-4224-acc2-a655b1323036"/>
+      </transition>
+      <transition id="a0837c5b-2243-49fc-8a47-e520e1c0cb5a">
+        <name>
+          <text>Request For Payment SUBMITTED by EMPLOYEE</text>
+        </name>
+      </transition>
+      <transition id="8292e0af-48ee-4153-ab57-d975e9c44ca0">
+        <name>
+          <text>Start trip</text>
+        </name>
+      </transition>
+      <transition id="skip_7">
+        <name>
+          <text>skip_7</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="65bc1211-4bb0-4065-a01b-1d9ff77e5afa"/>
+      </transition>
+      <transition id="11a815bc-d6dc-4cc8-a01e-fd3d9d2dd793">
+        <name>
+          <text>Declaration APPROVED by PRE_APPROVER</text>
+        </name>
+      </transition>
+      <transition id="74d6c273-ebf6-43f9-80d0-e3808ed59dfe">
+        <name>
+          <text>Declaration APPROVED by ADMINISTRATION</text>
+        </name>
+      </transition>
+      <transition id="61255c25-bd98-4752-ac56-5b3efd220d5f">
+        <name>
+          <text>Permit APPROVED by ADMINISTRATION</text>
+        </name>
+      </transition>
+      <transition id="8b48f27c-c3a0-48c3-b60e-714f5fab8dbc">
+        <name>
+          <text>Permit FINAL_APPROVED by SUPERVISOR</text>
+        </name>
+      </transition>
+      <transition id="f8961e58-05ce-4dec-888a-4c8ef75dedf9">
+        <name>
+          <text>Declaration FINAL_APPROVED by SUPERVISOR</text>
+        </name>
+      </transition>
+      <transition id="0814eda2-2d44-4c2a-9e60-f6edcd6ab8e5">
+        <name>
+          <text>Request Payment</text>
+        </name>
+      </transition>
+      <transition id="ef68463a-6686-4ce2-a269-8e1b99f0791e">
+        <name>
+          <text>Permit APPROVED by BUDGET OWNER</text>
+        </name>
+      </transition>
+      <transition id="skip_3">
+        <name>
+          <text>skip_3</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="b2fa4f21-3d27-4757-9dd4-af485a650af2"/>
+      </transition>
+      <transition id="7d12d614-7c92-4fdc-a34f-3b2fe3ddb2a1">
+        <name>
+          <text>Request For Payment APPROVED by ADMINISTRATION</text>
+        </name>
+      </transition>
+      <transition id="db23f06c-f6fb-4103-96d2-6b3b75476e7a">
+        <name>
+          <text>Declaration REJECTED by ADMINISTRATION</text>
+        </name>
+      </transition>
+      <transition id="db6798b0-70cb-4399-9681-35f6073d4bab">
+        <name>
+          <text>Payment Handled</text>
+        </name>
+      </transition>
+      <transition id="81a8a306-965b-469e-a1ee-93676b933d13">
+        <name>
+          <text>Permit APPROVED by PRE_APPROVER</text>
+        </name>
+      </transition>
+      <transition id="37c55a2d-f928-47ee-aa6d-17bfa18b4de5">
+        <name>
+          <text>Request For Payment FINAL_APPROVED by SUPERVISOR</text>
+        </name>
+      </transition>
+      <arc id="2639031802880" source="81a8a306-965b-469e-a1ee-93676b933d13" target="p_4"/>
+      <arc id="2639031806336" source="p_3" target="61255c25-bd98-4752-ac56-5b3efd220d5f"/>
+      <arc id="2639031807104" source="61255c25-bd98-4752-ac56-5b3efd220d5f" target="p_5"/>
+      <arc id="2639031807488" source="p_6" target="skip_3"/>
+      <arc id="2639031806720" source="a0837c5b-2243-49fc-8a47-e520e1c0cb5a" target="p_8"/>
+      <arc id="2639033926272" source="p_14" target="db23f06c-f6fb-4103-96d2-6b3b75476e7a"/>
+      <arc id="2639033927040" source="p_14" target="skip_6"/>
+      <arc id="2639033928576" source="p_18" target="skip_8"/>
+      <arc id="2639033928960" source="0730fc06-88c7-4840-b71a-39379cf45c5d" target="p_17"/>
+      <arc id="2639033929728" source="p_20" target="db6798b0-70cb-4399-9681-35f6073d4bab"/>
+      <arc id="2639033930112" source="112ae79c-6a94-47b9-8ccb-92e107b48862" target="p_13"/>
+      <arc id="2639033927568" source="p_12" target="skip_7"/>
+      <arc id="2639033927952" source="11a815bc-d6dc-4cc8-a01e-fd3d9d2dd793" target="p_17"/>
+      <arc id="2639033928336" source="74d6c273-ebf6-43f9-80d0-e3808ed59dfe" target="p_18"/>
+      <arc id="2639031809696" source="8b48f27c-c3a0-48c3-b60e-714f5fab8dbc" target="p_6"/>
+      <arc id="2639033925792" source="p_13" target="ed2ede17-ae30-4a89-aefc-b87c9bdae359"/>
+      <arc id="2639033926560" source="p_16" target="112ae79c-6a94-47b9-8ccb-92e107b48862"/>
+      <arc id="2639033929248" source="f8961e58-05ce-4dec-888a-4c8ef75dedf9" target="p_19"/>
+      <arc id="2639033929632" source="0814eda2-2d44-4c2a-9e60-f6edcd6ab8e5" target="p_20"/>
+      <arc id="2639031807920" source="source" target="c6d31d8e-1c5c-45fe-8b34-2c85de9774f7"/>
+      <arc id="2639031809456" source="p_5" target="ef68463a-6686-4ce2-a269-8e1b99f0791e"/>
+      <arc id="2639031801008" source="p_8" target="7d12d614-7c92-4fdc-a34f-3b2fe3ddb2a1"/>
+      <arc id="2639031806528" source="c6d31d8e-1c5c-45fe-8b34-2c85de9774f7" target="p_3"/>
+      <arc id="2639031808832" source="p_5" target="skip_2"/>
+      <arc id="2639031807296" source="p_6" target="a0837c5b-2243-49fc-8a47-e520e1c0cb5a"/>
+      <arc id="2639031804224" source="8292e0af-48ee-4153-ab57-d975e9c44ca0" target="p_10"/>
+      <arc id="2639033926464" source="db23f06c-f6fb-4103-96d2-6b3b75476e7a" target="p_16"/>
+      <arc id="2639033928768" source="p_18" target="0730fc06-88c7-4840-b71a-39379cf45c5d"/>
+      <arc id="2639033929920" source="db6798b0-70cb-4399-9681-35f6073d4bab" target="sink"/>
+      <arc id="2639031806288" source="p_3" target="81a8a306-965b-469e-a1ee-93676b933d13"/>
+      <arc id="2639031805136" source="p_3" target="skip_1"/>
+      <arc id="2639031808208" source="ef68463a-6686-4ce2-a269-8e1b99f0791e" target="p_4"/>
+      <arc id="2639031804368" source="p_10" target="d9d9906e-0d94-40fe-aa4a-bc3fb9d3cebc"/>
+      <arc id="2639033927760" source="p_12" target="11a815bc-d6dc-4cc8-a01e-fd3d9d2dd793"/>
+      <arc id="2639033928144" source="p_12" target="74d6c273-ebf6-43f9-80d0-e3808ed59dfe"/>
+      <arc id="2639031803744" source="p_9" target="37c55a2d-f928-47ee-aa6d-17bfa18b4de5"/>
+      <arc id="2639031801440" source="37c55a2d-f928-47ee-aa6d-17bfa18b4de5" target="p_7"/>
+      <arc id="2639033925984" source="ed2ede17-ae30-4a89-aefc-b87c9bdae359" target="p_14"/>
+      <arc id="2639033930208" source="d9d9906e-0d94-40fe-aa4a-bc3fb9d3cebc" target="p_13"/>
+      <arc id="2639033927136" source="skip_6" target="p_12"/>
+      <arc id="2639033928672" source="skip_8" target="p_17"/>
+      <arc id="2639033929056" source="p_17" target="f8961e58-05ce-4dec-888a-4c8ef75dedf9"/>
+      <arc id="2639033929440" source="p_19" target="0814eda2-2d44-4c2a-9e60-f6edcd6ab8e5"/>
+      <arc id="2639031801968" source="skip_1" target="p_4"/>
+      <arc id="2639031809264" source="skip_2" target="p_4"/>
+      <arc id="2639031808880" source="p_4" target="8b48f27c-c3a0-48c3-b60e-714f5fab8dbc"/>
+      <arc id="2639031808112" source="skip_3" target="p_7"/>
+      <arc id="2639031804272" source="7d12d614-7c92-4fdc-a34f-3b2fe3ddb2a1" target="p_9"/>
+      <arc id="2639031805424" source="p_7" target="8292e0af-48ee-4153-ab57-d975e9c44ca0"/>
+      <arc id="2639033927664" source="skip_7" target="p_17"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>
